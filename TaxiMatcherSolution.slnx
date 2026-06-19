@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TaxiMatcher.Benchmark/TaxiMatcher.Benchmark.csproj" />
+  <Project Path="TaxiMatcher.Core/TaxiMatcher.Core.csproj" />
+  <Project Path="TaxiMatcher.Tests/TaxiMatcher.Tests.csproj" />
+</Solution>
